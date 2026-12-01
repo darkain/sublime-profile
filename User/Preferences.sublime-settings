@@ -60,4 +60,5 @@
 	"themed_title_bar": false,
 	"trim_trailing_white_space_on_save": true,
 	"index_files": true,
+	"file_icon_theme": "A File Icon (Mono).sublime-file-icons",
 }
